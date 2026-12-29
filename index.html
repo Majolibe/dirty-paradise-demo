@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src data: blob:; font-src 'self' data:; connect-src 'self' data: blob:; frame-src blob: data: about:; worker-src blob:">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dirty Paradise · Demo</title>
+<style>
+.cluster-test-tools{display:none !important}
+body{background:#0b0d12}
+#lock{margin:35vh auto 0;width:min(320px,86vw);display:grid;gap:12px;color:#fff;font:16px system-ui,sans-serif;text-align:center}
+#lock input,#lock button{font:inherit;padding:12px;border-radius:8px;border:1px solid #444;text-align:center}
+#lock input{background:#161a22;color:#fff}
+#lock button{background:#e7b84b;border-color:#e7b84b;color:#141414;font-weight:700;cursor:pointer}
+#lock button:disabled{opacity:.6;cursor:wait}
+#lock small,#lock details{color:#aab0bd;font-size:13px}
+#lock summary{cursor:pointer;text-decoration:underline}
+#lock pre{white-space:pre-wrap;text-align:left;font:13px/1.5 system-ui,sans-serif;margin:12px 0 32px}
+</style>
+</head>
+<body>
+<div id="root" data-page="stage"></div>
+<form id="lock">
+<label for="password">Dirty Paradise is private. Enter the password.</label>
+<input id="password" type="password" autocomplete="current-password" autofocus required>
+<button type="submit">Play</button>
+<p id="note" role="status"></p>
+<small>By pressing Play you accept the Terms of Use.<br>© 2026 Majolibe Inc. All rights reserved.</small>
+<details><summary>Terms of Use</summary><pre>Terms of Use
+
+1. Ownership. This game, including its software, code, mathematics, artwork, animation, music, sound, texts, names and logos, belongs to Majolibe Inc or its licensors. All rights reserved. Opening or playing the game gives you no rights to any of it.
+
+2. Permitted use. You may play this demo for your own private evaluation. It is played with play money only. No real money can be bet or won.
+
+3. You may not, without prior written permission from Majolibe Inc:
+(a) copy, download, save, reproduce, publish, distribute, transmit, show or make available the game or any part of it;
+(b) modify it or create derivative works from it;
+(c) reverse engineer, decompile or disassemble it, or try to work out its source code or mathematics;
+(d) use bots, scripts or other automated means to play it or to copy or extract anything from it;
+(e) bypass or try to bypass its password or other protection;
+(f) sell, license, rent or otherwise exploit it;
+(g) publish screenshots or recordings of it.
+Nothing here limits a right that mandatory law gives you.
+
+4. Confidentiality. The password is personal to the person it was given to. Do not pass it on.
+
+5. No warranty. The demo is a work in progress, provided as it is. It may change or be withdrawn at any time.
+
+6. Ending your access. Your permission to play ends if you break these terms.</pre></details>
+</form>
+<script src="open.js"></script>
+</body>
+</html>
