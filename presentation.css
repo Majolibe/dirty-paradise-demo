@@ -1,0 +1,13 @@
+/* A single stable counter in the original bonus theme and HUD position. */
+.spin-counter[data-remaining] > :is(.spin-big,.spin-words){display:none}
+.spin-counter .count41{display:grid;grid-template-columns:1fr;justify-items:center;gap:.12em;padding:.1em .45em}
+.count41 b{font-size:1.04em;font-weight:800;line-height:1.15;letter-spacing:.1em;text-transform:uppercase;color:#fff4d5}
+.count41 strong{font:italic 900 3em/.95 'Bodoni MT',Didot,Georgia,serif;color:var(--accent);font-variant-numeric:lining-nums tabular-nums;text-shadow:0 .04em 0 #4a2402,0 0 .24em #0008}
+.spin-counter[data-remaining="1"] .count41 strong{color:#ffebe3;text-shadow:0 0 .25em #ff772f,0 .04em 0 #4a2402}
+.spin-counter[data-layout='portrait'] .count41{padding:.02em .18em}
+.spin-counter[data-layout='portrait'] .count41 strong{font-size:2.55em}
+.bonus-intro[data-tone='cartel'] .intro-body{gap:.38em}
+.bonus-intro[data-tone='cartel'] .intro-removed h4{font-size:1.12em;color:#ffd36a}
+.bonus-intro[data-tone='cartel'] .intro-removed .remove41{margin:.12em auto 0;max-width:28em;font-size:.95em;line-height:1.15}
+.bonus-intro[data-tone='cartel'] .intro-body .intro-note{font-size:.92em;line-height:1.12;padding:.18em 0}
+.bonus-intro[data-tone='cartel'] .intro-lead>div{max-width:21em}
