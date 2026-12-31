@@ -7,11 +7,15 @@ form.addEventListener('submit', (event) => {
     style.href = href
     document.head.appendChild(style)
   }
+  const button = form.querySelector('button'), note = document.getElementById('note')
+  button.disabled = true
+  note.textContent = 'Loading…'
   for (const src of ['data.js', 'app.js']) {
     const script = document.createElement('script')
     script.src = src
     script.async = false
+    script.onerror = () => { note.textContent = 'Could not load the game. Reload the page and try again.' }
+    if (src === 'app.js') script.onload = () => form.remove()
     document.body.appendChild(script)
   }
-  form.remove()
 })
